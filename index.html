@@ -3,15 +3,167 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Enes.dev — modern web deneyimleri." />
-    <title>Enes.dev</title>
+    <meta name="description" content="Enes.dev — strateji, tasarım ve kodla modern dijital deneyimler." />
+    <meta name="theme-color" content="#08080c" />
+    <title>Enes.dev — Creative Developer</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <main>
-      <p>Enes.dev</p>
-      <h1>Modern web deneyimleri.</h1>
-      <p>Siyah, beyaz ve koyu mor ile güçlü bir dijital kimlik.</p>
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Ana menü">
+        <a class="brand" href="#top" aria-label="Enes.dev ana sayfa">
+          <span class="brand-mark">E</span>
+          <span>enes<span class="brand-dot">.dev</span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menüyü aç">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#hakkimda">Hakkımda</a>
+          <a href="#hizmetler">Hizmetler</a>
+          <a href="#projeler">Projeler</a>
+          <a class="nav-cta" href="#iletisim">Proje Başlat</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero container" id="top">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> Yaratıcı Developer &amp; Tasarımcı</p>
+          <h1>Dijital fikirleri <span>güçlü deneyimlere</span> dönüştürüyorum.</h1>
+          <p class="hero-text">Enes.dev; strateji, tasarım ve kodla markaları geleceğe taşıyan modern dijital çözümler üretir.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projeler">Çalışmaları Gör <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#iletisim">İletişime Geç</a>
+          </div>
+          <ul class="hero-tags" aria-label="Uzmanlık alanları">
+            <li>Web Tasarımı</li>
+            <li>Frontend</li>
+            <li>UI/UX</li>
+          </ul>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="code-card">
+            <div class="code-top">
+              <div class="code-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <p>enes.dev</p>
+            </div>
+            <pre><code><span class="code-purple">const</span> enes = {
+  role: <span class="code-white">"Creative Developer"</span>,
+  focus: <span class="code-white">"Design &amp; Code"</span>,
+  available: <span class="code-purple">true</span>
+};</code></pre>
+            <div class="code-footer"><span class="status-dot"></span> Yeni projelere açığım</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="hakkimda">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Hakkımda</p>
+          <h2>Fikirden üretime,<br /><span>uçtan uca</span> dijital çözümler.</h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-lead reveal">Güzel görünen değil, anlamlı çalışan dijital ürünler tasarlıyorum. Her projede estetik, kullanılabilirlik ve performansın aynı noktada buluşmasını hedefliyorum.</p>
+          <div class="about-points reveal">
+            <article>
+              <span>01</span>
+              <h3>Stratejik düşünce</h3>
+              <p>Her kararı kullanıcıların ihtiyaçları ve projenin hedefleri doğrultusunda şekillendiririm.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Detaya önem</h3>
+              <p>Mikro etkileşimlerden tipografiye kadar tüm detayları bütüncül bir deneyimin parçası yaparım.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="hizmetler">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Hizmetler</p>
+          <h2>İhtiyacınız olan<br /><span>tüm dijital beceriler.</span></h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-number">01</span>
+            <h3>Web Tasarımı</h3>
+            <p>Markanıza özel, modern ve dönüşüm odaklı web arayüzleri tasarlarım.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-number">02</span>
+            <h3>Frontend Geliştirme</h3>
+            <p>Hızlı, erişilebilir ve her cihazda sorunsuz çalışan web deneyimleri kodlarım.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-number">03</span>
+            <h3>UI/UX Deneyimi</h3>
+            <p>Kullanıcı yolculuğunu sadeleştirir, arayüzleri sezgisel hale getiririm.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-number">04</span>
+            <h3>Marka Kimliği</h3>
+            <p>Dijital dünyada tutarlı ve akılda kalıcı bir görsel dil oluştururum.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="projeler">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Seçili Çalışmalar</p>
+          <h2>Tasarımın <span>gücüyle</span> üretilmiş projeler.</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-visual project-one"><span>Nova</span></div>
+            <div class="project-info">
+              <div><h3>Nova Studio</h3><p>Dijital ürün deneyimi</p></div>
+              <span aria-hidden="true">↗</span>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-visual project-two"><span>Pulse</span></div>
+            <div class="project-info">
+              <div><h3>Pulse Dashboard</h3><p>Veri odaklı platform</p></div>
+              <span aria-hidden="true">↗</span>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-visual project-three"><span>Mono</span></div>
+            <div class="project-info">
+              <div><h3>Mono Commerce</h3><p>E-ticaret deneyimi</p></div>
+              <span aria-hidden="true">↗</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact container reveal" id="iletisim">
+        <div>
+          <p class="section-kicker">İletişim</p>
+          <h2>Birlikte harika<br />bir şey üretelim.</h2>
+          <p>Yeni bir proje, fikir veya iş birliği için bana ulaşın.</p>
+        </div>
+        <a class="button button-primary" href="mailto:hello@enes.dev">E-posta Gönder <span aria-hidden="true">↗</span></a>
+      </section>
     </main>
+
+    <footer class="site-footer container">
+      <a class="brand" href="#top" aria-label="Enes.dev ana sayfa">
+        <span class="brand-mark">E</span>
+        <span>enes<span class="brand-dot">.dev</span></span>
+      </a>
+      <p>© <span id="year"></span> Enes.dev. Tüm hakları saklıdır.</p>
+      <a href="#top">Yukarı çık <span aria-hidden="true">↑</span></a>
+    </footer>
   </body>
 </html>
