@@ -1,0 +1,35 @@
+:root {
+  color-scheme: dark;
+  --black: #08080c;
+  --white: #f7f7fb;
+  --purple: #2b1245;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--black);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 720px;
+  padding: 48px;
+  text-align: center;
+}
+
+h1 {
+  color: var(--white);
+  font-size: clamp(2.5rem, 8vw, 5rem);
+}
+
+p:last-child {
+  color: #c9b8dc;
+}
