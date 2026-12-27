@@ -13,6 +13,7 @@ Ardından `http://localhost:8000` adresini açın.
 ## Dosyalar
 
 - `index.html`: Site içeriği ve bölümleri
+- `enes-dev.html`: CSS, JavaScript ve simge gömülü tek dosyalık HTML sürümü
 - `styles.css`: Renk paleti, responsive tasarım ve animasyonlar
 - `script.js`: Mobil menü, reveal animasyonları ve dinamik yıl
 - `favicon.svg`: Site simgesi
