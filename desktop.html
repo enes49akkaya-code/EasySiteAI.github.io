@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Windows 11 benzeri etkileşimli masaüstü simülasyonu." />
+    <title>Windows 11 Masaüstü Simülasyonu</title>
+    <link rel="stylesheet" href="desktop.css" />
+  </head>
+  <body>
+    <main class="desktop" id="desktop" aria-label="Windows 11 benzeri masaüstü">
+      <p class="desktop-hint" id="desktop-hint">Başlat menüsünden veya görev çubuğundan bir uygulama açın.</p>
+
+      <section class="window" id="window-notepad" data-app="notepad" aria-label="Not Defteri" hidden>
+        <header class="title-bar">
+          <span class="window-title">Not Defteri</span>
+          <div class="window-controls">
+            <button type="button" data-action="minimize" aria-label="Not Defteri’ni küçült">−</button>
+            <button type="button" data-action="maximize" aria-label="Not Defteri’ni büyüt">□</button>
+            <button type="button" data-action="close" aria-label="Not Defteri’ni kapat">×</button>
+          </div>
+        </header>
+        <div class="window-body notepad-body">
+          <textarea id="notepad-content" aria-label="Not Defteri içeriği" spellcheck="false">Hoş geldiniz!</textarea>
+        </div>
+      </section>
+
+      <section class="window" id="window-calculator" data-app="calculator" aria-label="Hesap Makinesi" hidden>
+        <header class="title-bar">
+          <span class="window-title">Hesap Makinesi</span>
+          <div class="window-controls">
+            <button type="button" data-action="minimize" aria-label="Hesap Makinesi’ni küçült">−</button>
+            <button type="button" data-action="maximize" aria-label="Hesap Makinesi’ni büyüt">□</button>
+            <button type="button" data-action="close" aria-label="Hesap Makinesi’ni kapat">×</button>
+          </div>
+        </header>
+        <div class="window-body calculator-body">
+          <output class="calculator-display" id="calculator-display" aria-live="polite">0</output>
+          <div class="calculator-grid">
+            <button type="button" data-calc="C">C</button>
+            <button type="button" data-calc="backspace" aria-label="Son karakteri sil">⌫</button>
+            <button type="button" data-calc="(" aria-label="Açık parantez">(</button>
+            <button type="button" data-calc=")" aria-label="Kapalı parantez">)</button>
+            <button type="button" data-calc="7">7</button>
+            <button type="button" data-calc="8">8</button>
+            <button type="button" data-calc="9">9</button>
+            <button type="button" data-calc="/" aria-label="Böl">÷</button>
+            <button type="button" data-calc="4">4</button>
+            <button type="button" data-calc="5">5</button>
+            <button type="button" data-calc="6">6</button>
+            <button type="button" data-calc="*" aria-label="Çarp">×</button>
+            <button type="button" data-calc="1">1</button>
+            <button type="button" data-calc="2">2</button>
+            <button type="button" data-calc="3">3</button>
+            <button type="button" data-calc="-" aria-label="Çıkar">−</button>
+            <button type="button" data-calc="0">0</button>
+            <button type="button" data-calc="." aria-label="Ondalık ayırıcı">.</button>
+            <button type="button" data-calc="=" aria-label="Sonuç">=</button>
+            <button type="button" data-calc="+" aria-label="Topla">+</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="window" id="window-explorer" data-app="explorer" aria-label="Dosya Gezgini" hidden>
+        <header class="title-bar">
+          <span class="window-title">Dosya Gezgini</span>
+          <div class="window-controls">
+            <button type="button" data-action="minimize" aria-label="Dosya Gezgini’ni küçült">−</button>
+            <button type="button" data-action="maximize" aria-label="Dosya Gezgini’ni büyüt">□</button>
+            <button type="button" data-action="close" aria-label="Dosya Gezgini’ni kapat">×</button>
+          </div>
+        </header>
+        <div class="window-body explorer-body">
+          <div class="explorer-toolbar">
+            <strong id="explorer-path">/</strong>
+            <button type="button" id="explorer-up">Yukarı</button>
+          </div>
+          <ul class="file-list" id="explorer-files"></ul>
+          <p class="explorer-preview" id="explorer-preview">Bir klasör veya dosya seçin.</p>
+        </div>
+      </section>
+
+      <section class="start-menu" id="start-menu" aria-label="Başlat menüsü" hidden>
+        <h2>Başlat</h2>
+        <div class="app-list">
+          <button type="button" data-open-app="notepad">
+            <span class="app-icon" aria-hidden="true">📝</span>
+            <span>Not Defteri</span>
+          </button>
+          <button type="button" data-open-app="calculator">
+            <span class="app-icon" aria-hidden="true">🧮</span>
+            <span>Hesap Makinesi</span>
+          </button>
+          <button type="button" data-open-app="explorer">
+            <span class="app-icon" aria-hidden="true">📁</span>
+            <span>Dosya Gezgini</span>
+          </button>
+        </div>
+      </section>
+
+      <footer class="taskbar" aria-label="Görev çubuğu">
+        <button type="button" id="start-button" aria-expanded="false" aria-controls="start-menu">
+          <span class="start-logo" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span>Başlat</span>
+        </button>
+        <div class="taskbar-apps">
+          <button type="button" class="taskbar-app" data-taskbar-app="notepad" aria-label="Not Defteri’ni aç veya küçült">📝</button>
+          <button type="button" class="taskbar-app" data-taskbar-app="calculator" aria-label="Hesap Makinesi’ni aç veya küçült">🧮</button>
+          <button type="button" class="taskbar-app" data-taskbar-app="explorer" aria-label="Dosya Gezgini’ni aç veya küçült">📁</button>
+        </div>
+        <time id="clock" aria-label="Güncel saat"></time>
+      </footer>
+    </main>
+    <script src="desktop.js"></script>
+  </body>
+</html>
